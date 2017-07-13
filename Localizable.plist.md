@@ -1,1 +1,1 @@
-Localizable.plist
+Coming soon
