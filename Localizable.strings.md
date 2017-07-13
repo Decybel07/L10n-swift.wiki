@@ -1,1 +1,1 @@
-Localizable.strings
+Coming soon
