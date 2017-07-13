@@ -1,1 +1,1 @@
-Localizable.stringsdict
+Coming soon
