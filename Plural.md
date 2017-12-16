@@ -12,3 +12,15 @@ Some languages don't indicate plurals (such as Japanese), while for others the w
 
 ### How to define a key for a plural.
 A native apple solution requires the plural to be defined in the file `* .stringsdict` with strange` NSStringFormatSpecTypeKey` keys. However, in L10n-swift plurals can be defined in every supported format in the simplest form.
+
+#### *.plist
+[[/Images/Plural.plist.png|Plural in *.plist format]]
+
+#### *.stringsdict
+[[/Images/Plural.stringsdict.png|Plural in *.stringsdict format]]
+
+#### *.json
+[[/Images/Plural.json.png|Plural in *.json format]]
+
+#### *.strings
+[[/Images/Plural.strings.png|Plural in *.strings format]]
