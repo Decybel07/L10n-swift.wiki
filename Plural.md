@@ -9,3 +9,6 @@ Some languages don't indicate plurals (such as Japanese), while for others the w
 * **many** - used to indicate a large number, but this also depends on the language.
 * **other** - used to indicate every number that isn't covered by the above categories.
 * **floating** - used to indicate a floating-point number (New). 
+
+### How to define a key for a plural.
+A native apple solution requires the plural to be defined in the file `* .stringsdict` with strange` NSStringFormatSpecTypeKey` keys. However, in L10n-swift plurals can be defined in every supported format in the simplest form.
