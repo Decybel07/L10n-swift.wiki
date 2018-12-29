@@ -1,4 +1,4 @@
-1. ### I added `Localizable.strings` but nothing happens and the app just add the translation key to my label.
+1. ### I added `Localizable.strings` but nothing happens and the app just display the translation key in my label.
 Check your file name. The default name for the translation file is `Localizable.*` (Localizable.strings, Localizable.json, etc). If you want to use a different name then you have to add the `resource` parameter:
 `"translationKey".l10n(resource: "CustomFileName")`
 
